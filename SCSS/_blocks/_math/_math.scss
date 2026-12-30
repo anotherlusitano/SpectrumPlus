@@ -1,6 +1,18 @@
 span.math {
-  font-family: MJXZERO, 'MJXTEX-I';
+  font-family: MJX-TEX-ZERO, MJX-TEX-I, MJXZERO, 'MJXTEX-I';
   font-size: 1.1em;
+}
+
+mjx-container {
+  font-family: MJX-TEX-ZERO, MJX-TEX-N, MJXZERO, MJXTEX;
+}
+
+mjx-container * {
+  font-family: inherit;
+}
+
+mjx-container mjx-math :not([class*='TEX-']):not(mjx-break) {
+  font-family: inherit;
 }
 
 .MJX-TEX {
